@@ -1,4 +1,4 @@
-# NewSupportManager (v4.2)
+# NewSupportManager (v4.3)
 SCP: Classified Site plugin
 
 Данный плагин заменяет существующий в игре SupportManager на новый. Отличия:
